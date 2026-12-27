@@ -149,67 +149,12 @@
             </div>
           </article>
 
-          <!-- 02 PhishDetector -->
-          <article class="project arch-card" data-kind="security" style="border: 1px solid rgba(255,255,255,0.12); border-radius: 6px; background: rgba(12,15,18,0.82); overflow: hidden;">
-            <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(290px, 1fr)); gap: 28px; padding: 28px; align-items: center;">
-              <div>
-                <div style="display: flex; align-items: center; gap: 12px; margin-bottom: 14px;">
-                  <span style="padding: 3px 9px; background: #d4ff3f; color: #090b0d; font-family: monospace; font-size: 0.75rem; font-weight: 700;">02</span>
-                  <span style="font-family: monospace; font-size: 0.75rem; letter-spacing: 0.1em; color: #f59e0b;">THREAT DETECTION</span>
-                </div>
-                <h3 style="font-size: 1.75rem; margin: 0 0 6px;">PhishDetector</h3>
-                <div style="font-size: 0.95rem; opacity: 0.75; margin-bottom: 12px;">Real-Time Phishing URL &amp; Content Detection Web App</div>
-                <p style="font-size: 0.94rem; line-height: 1.65; opacity: 0.88; margin: 0 0 18px;">
-                  Web application that scans URLs, domains, and suspicious page or message content in real time to detect phishing indicators, lookalike domains, and credential-harvesting patterns.
-                </p>
-                <div class="tools" style="display: flex; flex-wrap: wrap; gap: 8px;">
-                  <span>Python</span><span>FastAPI</span><span>React</span><span>URL Heuristics</span><span>DOM Scan</span>
-                </div>
-              </div>
-
-              <div style="border: 1px solid rgba(255,255,255,0.1); border-radius: 4px; background: #070a0d; padding: 14px;">
-                <canvas class="arch-telemetry" data-telemetry="phish" aria-hidden="true" style="width: 100%; height: 150px; display: block;"></canvas>
-                <div style="display: flex; justify-content: space-between; font-family: monospace; font-size: 0.72rem; padding-top: 10px; border-top: 1px solid rgba(255,255,255,0.08); margin-top: 8px;">
-                  <span style="opacity: 0.7;">PHISH SCANNER</span>
-                  <span style="color: #f59e0b;">SPOOF DETECTED</span>
-                </div>
-              </div>
-            </div>
-
-            <button type="button" class="arch-toggle" aria-expanded="false" style="width: 100%; display: flex; justify-content: space-between; align-items: center; padding: 12px 28px; border: 0; border-top: 1px solid rgba(255,255,255,0.09); background: rgba(255,255,255,0.02); color: inherit; font-family: monospace; font-size: 0.76rem; letter-spacing: 0.08em; cursor: pointer;">
-              <span class="arch-toggle-label">[+] INSPECT_ARCHITECTURE</span>
-              <span class="arch-chevron">⌄</span>
-            </button>
-
-            <div class="arch-drawer" hidden style="padding: 24px 28px; border-top: 1px solid rgba(255,255,255,0.08); background: rgba(255,255,255,0.015);">
-              <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 28px;">
-                <div>
-                  <div style="font-family: monospace; font-size: 0.72rem; letter-spacing: 0.1em; opacity: 0.65; margin-bottom: 12px;">ENGINEERING HIGHLIGHTS</div>
-                  <ul style="margin: 0 0 18px 18px; line-height: 1.7; font-size: 0.9rem; opacity: 0.9;">
-                    <li>Inspects URL structure, typosquatting patterns, suspicious TLDs, and redirect chains.</li>
-                    <li>Scans page/form attributes for credential-harvesting behavior and spoofed brand indicators.</li>
-                    <li>Returns an explainable risk score with flagged indicators in a clean web dashboard.</li>
-                  </ul>
-                  <a class="btn" href="https://github.com/Hitheshk-06" target="_blank" rel="noopener">View on GitHub ↗</a>
-                </div>
-                <div>
-                  <div style="font-family: monospace; font-size: 0.72rem; letter-spacing: 0.1em; opacity: 0.65; margin-bottom: 12px;">SYSTEM PIPELINE</div>
-                  <div style="display: flex; flex-direction: column; gap: 10px;">
-                    <div style="padding: 12px 14px; border: 1px solid rgba(255,255,255,0.1); border-radius: 4px;"><div style="font-family: monospace; font-size: 0.68rem; color: #d4ff3f;">01 · INPUT</div><div style="font-size: 0.88rem; margin-top: 2px;">Target URL, Domain &amp; Page Content</div></div>
-                    <div style="padding: 12px 14px; border: 1px solid rgba(255,255,255,0.1); border-radius: 4px;"><div style="font-family: monospace; font-size: 0.68rem; color: #d4ff3f;">02 · PROCESSING</div><div style="font-size: 0.88rem; margin-top: 2px;">Heuristic Analyzer + Lookalike &amp; SSL Checks</div></div>
-                    <div style="padding: 12px 14px; border: 1px solid rgba(255,255,255,0.1); border-radius: 4px;"><div style="font-family: monospace; font-size: 0.68rem; color: #d4ff3f;">03 · OUTPUT</div><div style="font-size: 0.88rem; margin-top: 2px;">Risk Verdict, Indicators &amp; Safe-Browse Alert</div></div>
-                  </div>
-                </div>
-              </div>
-            </div>
-          </article>
-
           <!-- 02 DineDash -->
           <article class="project arch-card" data-kind="web" style="border: 1px solid rgba(255,255,255,0.12); border-radius: 6px; background: rgba(12,15,18,0.82); overflow: hidden;">
             <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(290px, 1fr)); gap: 28px; padding: 28px; align-items: center;">
               <div>
                 <div style="display: flex; align-items: center; gap: 12px; margin-bottom: 14px;">
-                  <span style="padding: 3px 9px; background: #d4ff3f; color: #090b0d; font-family: monospace; font-size: 0.75rem; font-weight: 700;">03</span>
+                  <span style="padding: 3px 9px; background: #d4ff3f; color: #090b0d; font-family: monospace; font-size: 0.75rem; font-weight: 700;">02</span>
                   <span style="font-family: monospace; font-size: 0.75rem; letter-spacing: 0.1em; color: #f59e0b;">FULL-STACK</span>
                 </div>
                 <h3 style="font-size: 1.75rem; margin: 0 0 6px;">DineDash</h3>
@@ -264,7 +209,7 @@
             <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(290px, 1fr)); gap: 28px; padding: 28px; align-items: center;">
               <div>
                 <div style="display: flex; align-items: center; gap: 12px; margin-bottom: 14px;">
-                  <span style="padding: 3px 9px; background: #d4ff3f; color: #090b0d; font-family: monospace; font-size: 0.75rem; font-weight: 700;">04</span>
+                  <span style="padding: 3px 9px; background: #d4ff3f; color: #090b0d; font-family: monospace; font-size: 0.75rem; font-weight: 700;">03</span>
                   <span style="font-family: monospace; font-size: 0.75rem; letter-spacing: 0.1em; color: #f59e0b;">EDUCATION &amp; AI</span>
                 </div>
                 <h3 style="font-size: 1.75rem; margin: 0 0 6px;">StudyHive</h3>
@@ -319,7 +264,7 @@
             <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(290px, 1fr)); gap: 28px; padding: 28px; align-items: center;">
               <div>
                 <div style="display: flex; align-items: center; gap: 12px; margin-bottom: 14px;">
-                  <span style="padding: 3px 9px; background: #d4ff3f; color: #090b0d; font-family: monospace; font-size: 0.75rem; font-weight: 700;">05</span>
+                  <span style="padding: 3px 9px; background: #d4ff3f; color: #090b0d; font-family: monospace; font-size: 0.75rem; font-weight: 700;">04</span>
                   <span style="font-family: monospace; font-size: 0.75rem; letter-spacing: 0.1em; color: #f59e0b;">CAMPUS PLATFORM</span>
                 </div>
                 <h3 style="font-size: 1.75rem; margin: 0 0 6px;">CampusBuzz</h3>
