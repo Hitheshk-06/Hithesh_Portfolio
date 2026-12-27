@@ -434,6 +434,64 @@ const icons = { "sun": "<circle cx=\"12\" cy=\"12\" r=\"4\"/><path d=\"M12 2v2\"
     for (let y = 0; y < h; y += 22) { ctx.beginPath(); ctx.moveTo(0, y); ctx.lineTo(w, y); ctx.stroke(); }
   }
 
+  function drawPhishNet(ctx, w, h, time) {
+    ctx.clearRect(0, 0, w, h);
+    drawGrid(ctx, w, h);
+
+    const engines = [
+      { label: 'TEXT AI', y: 24, col: '#65eedc' },
+      { label: 'VISUAL AI', y: 52, col: '#c4b5fd' },
+      { label: 'NET AI', y: 80, col: '#d4ff3f' },
+      { label: 'QR INTEL', y: 108, col: '#f59e0b' }
+    ];
+    const fx = w * 0.64, fy = h * 0.45;
+
+    engines.forEach((eng, i) => {
+      ctx.strokeStyle = 'rgba(255,255,255,0.16)';
+      ctx.beginPath(); ctx.moveTo(74, eng.y); ctx.lineTo(fx - 20, fy); ctx.stroke();
+
+      const frac = ((time * 0.016 + i * 0.25) % 1);
+      const px = 74 + (fx - 20 - 74) * frac;
+      const py = eng.y + (fy - eng.y) * frac;
+      ctx.fillStyle = eng.col;
+      ctx.beginPath(); ctx.arc(px, py, 2.5, 0, Math.PI * 2); ctx.fill();
+
+      ctx.fillStyle = 'rgba(255,255,255,0.05)';
+      ctx.strokeStyle = eng.col;
+      ctx.fillRect(12, eng.y - 9, 62, 18);
+      ctx.strokeRect(12, eng.y - 9, 62, 18);
+      ctx.font = '600 8px monospace';
+      ctx.fillStyle = eng.col;
+      ctx.fillText(eng.label, 17, eng.y + 3);
+    });
+
+    // Fusion Verdict Node
+    const pulse = 20 + Math.sin(time * 0.07) * 3;
+    ctx.strokeStyle = 'rgba(212,255,63,0.45)';
+    ctx.beginPath(); ctx.arc(fx, fy, pulse, 0, Math.PI * 2); ctx.stroke();
+    ctx.fillStyle = 'rgba(212,255,63,0.16)';
+    ctx.strokeStyle = '#d4ff3f';
+    ctx.beginPath(); ctx.arc(fx, fy, 16, 0, Math.PI * 2); ctx.fill(); ctx.stroke();
+    ctx.font = '700 8px monospace';
+    ctx.fillStyle = '#d4ff3f';
+    ctx.fillText('FUSE', fx - 10, fy + 3);
+
+    // Verdict Box on right
+    const vx = w - 66;
+    ctx.strokeStyle = 'rgba(212,255,63,0.35)';
+    ctx.beginPath(); ctx.moveTo(fx + 16, fy); ctx.lineTo(vx, fy); ctx.stroke();
+    ctx.fillStyle = 'rgba(239,68,68,0.16)';
+    ctx.strokeStyle = '#ef4444';
+    ctx.fillRect(vx, fy - 13, 54, 26);
+    ctx.strokeRect(vx, fy - 13, 54, 26);
+    ctx.fillStyle = '#fca5a5';
+    ctx.fillText('BLOCK', vx + 13, fy + 3);
+
+    ctx.font = '600 10px monospace';
+    ctx.fillStyle = 'rgba(255,255,255,0.6)';
+    ctx.fillText('ALLOW / WARN / BLOCK · MV3 ACTIVE', 14, h - 10);
+  }
+
   function drawPhish(ctx, w, h, time) {
     ctx.clearRect(0, 0, w, h);
     drawGrid(ctx, w, h);
@@ -626,7 +684,8 @@ const icons = { "sun": "<circle cx=\"12\" cy=\"12\" r=\"4\"/><path d=\"M12 2v2\"
       if (!ctx) return;
       const w = cv.clientWidth, h = cv.clientHeight;
       const k = cv.dataset.telemetry;
-      if (k === 'phish') drawPhish(ctx, w, h, t);
+      if (k === 'phishnet') drawPhishNet(ctx, w, h, t);
+      else if (k === 'phish') drawPhish(ctx, w, h, t);
       else if (k === 'study') drawStudy(ctx, w, h, t);
       else if (k === 'dine') drawDine(ctx, w, h, t);
       else if (k === 'campus') drawCampus(ctx, w, h, t);

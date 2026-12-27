@@ -10,12 +10,12 @@
   <link rel="preload" as="font" type="font/woff" crossorigin href="./fonts/manrope-bold.woff">
   <link rel="preload" as="font" type="font/woff" crossorigin href="./fonts/dm-sans-regular.woff">
   <script>try{if(sessionStorage.getItem('rhk-appearance')==='light')document.documentElement.dataset.theme='light'}catch{}</script>
-  <link rel="stylesheet" href="./style.css?v=34">
+  <link rel="stylesheet" href="./style.css?v=35">
   <script src="./hithesh-intro.js?v=3"></script>
-  <script defer src="./js/network-bg.js?v=34"></script>
-  <script defer src="./main.js?v=34"></script>
+  <script defer src="./js/network-bg.js?v=35"></script>
+  <script defer src="./main.js?v=35"></script>
   <script defer src="./land.js"></script>
-  <script defer src="./globe.js?v=34"></script>
+  <script defer src="./globe.js?v=35"></script>
 </head>
 <body>
   <a href="#main" class="skip">Skip to content</a>
@@ -91,12 +91,70 @@
 
         <div class="arch-projects" style="display: flex; flex-direction: column; gap: 28px;">
 
-          <!-- 01 PhishDetector -->
+          <!-- 01 PhishNet AI -->
           <article class="project arch-card" data-kind="security" style="border: 1px solid rgba(212,255,63,0.45); border-radius: 6px; background: rgba(12,15,18,0.82); overflow: hidden;">
             <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(290px, 1fr)); gap: 28px; padding: 28px; align-items: center;">
               <div>
                 <div style="display: flex; align-items: center; gap: 12px; margin-bottom: 14px;">
                   <span style="padding: 3px 9px; background: #d4ff3f; color: #090b0d; font-family: monospace; font-size: 0.75rem; font-weight: 700;">01</span>
+                  <span style="font-family: monospace; font-size: 0.75rem; letter-spacing: 0.1em; color: #f59e0b;">AI &amp; CYBERSECURITY / FULL-STACK</span>
+                </div>
+                <h3 style="font-size: 1.75rem; margin: 0 0 6px;">PhishNet AI</h3>
+                <div style="font-size: 0.95rem; opacity: 0.75; margin-bottom: 12px;">Multimodal AI Phishing Detection &amp; Prevention Platform</div>
+                <p style="font-size: 0.94rem; line-height: 1.65; opacity: 0.88; margin: 0 0 18px;">
+                  A multimodal cybersecurity SaaS platform and Chrome Manifest V3 extension that detects phishing across emails, SMS, webpage screenshots, URLs, and QR codes—fusing Text AI, Visual AI, Network AI, and QR Intelligence into explainable Allow, Warn, and Block decisions backed by Supabase PostgreSQL.
+                </p>
+                <div class="tools" style="display: flex; flex-wrap: wrap; gap: 8px;">
+                  <span>React</span><span>TypeScript</span><span>Vite</span><span>Tailwind CSS</span><span>Python</span><span>FastAPI</span><span>Scikit-learn</span><span>OpenCV</span><span>Supabase</span><span>Chrome MV3</span><span>Docker</span>
+                </div>
+              </div>
+
+              <div style="border: 1px solid rgba(255,255,255,0.1); border-radius: 4px; background: #070a0d; padding: 14px;">
+                <canvas class="arch-telemetry" data-telemetry="phishnet" aria-hidden="true" style="width: 100%; height: 150px; display: block;"></canvas>
+                <div style="display: flex; justify-content: space-between; font-family: monospace; font-size: 0.72rem; padding-top: 10px; border-top: 1px solid rgba(255,255,255,0.08); margin-top: 8px;">
+                  <span style="opacity: 0.7;">MULTIMODAL FUSION</span>
+                  <span style="color: #d4ff3f;">30/30 TESTS PASS</span>
+                </div>
+              </div>
+            </div>
+
+            <button type="button" class="arch-toggle" aria-expanded="false" style="width: 100%; display: flex; justify-content: space-between; align-items: center; padding: 12px 28px; border: 0; border-top: 1px solid rgba(255,255,255,0.09); background: rgba(255,255,255,0.02); color: inherit; font-family: monospace; font-size: 0.76rem; letter-spacing: 0.08em; cursor: pointer;">
+              <span class="arch-toggle-label">[+] INSPECT_ARCHITECTURE</span>
+              <span class="arch-chevron">⌄</span>
+            </button>
+
+            <div class="arch-drawer" hidden style="padding: 24px 28px; border-top: 1px solid rgba(255,255,255,0.08); background: rgba(255,255,255,0.015);">
+              <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 28px;">
+                <div>
+                  <div style="font-family: monospace; font-size: 0.72rem; letter-spacing: 0.1em; opacity: 0.65; margin-bottom: 12px;">ENGINEERING HIGHLIGHTS</div>
+                  <ul style="margin: 0 0 18px 18px; line-height: 1.7; font-size: 0.9rem; opacity: 0.9;">
+                    <li><strong>4 Multimodal Detection Engines:</strong> TF-IDF NLP + SPF/DKIM/DMARC header checks (Text AI), OpenCV structural/palette inspection (Visual AI), SSRF-safe DNS/TLS/homograph/typosquatting/VirusTotal analysis (Network AI), and QR decoding into unified ALLOW / WARN / BLOCK verdicts with XAI evidence.</li>
+                    <li><strong>Production Security Hardening:</strong> Argon2 hashing, JWT auth, 5-attempt login lockout (423 Locked), audit logging, Supabase RLS, EXIF-stripped image validation, and slowapi rate limiting (30/30 passing automated tests).</li>
+                    <li><strong>Real-Time Chrome Extension (MV3):</strong> Intercepts suspicious sites via declarativeNetRequest and live Network AI checks with a warning page and false-positive reporting.</li>
+                  </ul>
+                  <div style="display: flex; flex-wrap: wrap; gap: 10px;">
+                    <a class="btn primary" href="https://phishnetai-theta.vercel.app" target="_blank" rel="noopener">Live Demo ↗</a>
+                    <a class="btn" href="https://github.com/Hitheshk-06/PhishNet_AI" target="_blank" rel="noopener">GitHub (Private) ↗</a>
+                  </div>
+                </div>
+                <div>
+                  <div style="font-family: monospace; font-size: 0.72rem; letter-spacing: 0.1em; opacity: 0.65; margin-bottom: 12px;">SYSTEM PIPELINE</div>
+                  <div style="display: flex; flex-direction: column; gap: 10px;">
+                    <div style="padding: 12px 14px; border: 1px solid rgba(255,255,255,0.1); border-radius: 4px;"><div style="font-family: monospace; font-size: 0.68rem; color: #d4ff3f;">01 · INPUT</div><div style="font-size: 0.88rem; margin-top: 2px;">Emails, SMS, Webpage Screenshots, URLs &amp; QR Codes</div></div>
+                    <div style="padding: 12px 14px; border: 1px solid rgba(255,255,255,0.1); border-radius: 4px;"><div style="font-family: monospace; font-size: 0.68rem; color: #d4ff3f;">02 · PROCESSING</div><div style="font-size: 0.88rem; margin-top: 2px;">Text AI + Visual AI + Network AI + QR Signal Fusion</div></div>
+                    <div style="padding: 12px 14px; border: 1px solid rgba(255,255,255,0.1); border-radius: 4px;"><div style="font-family: monospace; font-size: 0.68rem; color: #d4ff3f;">03 · OUTPUT</div><div style="font-size: 0.88rem; margin-top: 2px;">ALLOW / WARN / BLOCK Verdict, XAI Evidence &amp; MV3 Guard</div></div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- 02 PhishDetector -->
+          <article class="project arch-card" data-kind="security" style="border: 1px solid rgba(255,255,255,0.12); border-radius: 6px; background: rgba(12,15,18,0.82); overflow: hidden;">
+            <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(290px, 1fr)); gap: 28px; padding: 28px; align-items: center;">
+              <div>
+                <div style="display: flex; align-items: center; gap: 12px; margin-bottom: 14px;">
+                  <span style="padding: 3px 9px; background: #d4ff3f; color: #090b0d; font-family: monospace; font-size: 0.75rem; font-weight: 700;">02</span>
                   <span style="font-family: monospace; font-size: 0.75rem; letter-spacing: 0.1em; color: #f59e0b;">THREAT DETECTION</span>
                 </div>
                 <h3 style="font-size: 1.75rem; margin: 0 0 6px;">PhishDetector</h3>
@@ -151,7 +209,7 @@
             <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(290px, 1fr)); gap: 28px; padding: 28px; align-items: center;">
               <div>
                 <div style="display: flex; align-items: center; gap: 12px; margin-bottom: 14px;">
-                  <span style="padding: 3px 9px; background: #d4ff3f; color: #090b0d; font-family: monospace; font-size: 0.75rem; font-weight: 700;">02</span>
+                  <span style="padding: 3px 9px; background: #d4ff3f; color: #090b0d; font-family: monospace; font-size: 0.75rem; font-weight: 700;">03</span>
                   <span style="font-family: monospace; font-size: 0.75rem; letter-spacing: 0.1em; color: #f59e0b;">FULL-STACK</span>
                 </div>
                 <h3 style="font-size: 1.75rem; margin: 0 0 6px;">DineDash</h3>
@@ -206,7 +264,7 @@
             <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(290px, 1fr)); gap: 28px; padding: 28px; align-items: center;">
               <div>
                 <div style="display: flex; align-items: center; gap: 12px; margin-bottom: 14px;">
-                  <span style="padding: 3px 9px; background: #d4ff3f; color: #090b0d; font-family: monospace; font-size: 0.75rem; font-weight: 700;">03</span>
+                  <span style="padding: 3px 9px; background: #d4ff3f; color: #090b0d; font-family: monospace; font-size: 0.75rem; font-weight: 700;">04</span>
                   <span style="font-family: monospace; font-size: 0.75rem; letter-spacing: 0.1em; color: #f59e0b;">EDUCATION &amp; AI</span>
                 </div>
                 <h3 style="font-size: 1.75rem; margin: 0 0 6px;">StudyHive</h3>
@@ -261,7 +319,7 @@
             <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(290px, 1fr)); gap: 28px; padding: 28px; align-items: center;">
               <div>
                 <div style="display: flex; align-items: center; gap: 12px; margin-bottom: 14px;">
-                  <span style="padding: 3px 9px; background: #d4ff3f; color: #090b0d; font-family: monospace; font-size: 0.75rem; font-weight: 700;">04</span>
+                  <span style="padding: 3px 9px; background: #d4ff3f; color: #090b0d; font-family: monospace; font-size: 0.75rem; font-weight: 700;">05</span>
                   <span style="font-family: monospace; font-size: 0.75rem; letter-spacing: 0.1em; color: #f59e0b;">CAMPUS PLATFORM</span>
                 </div>
                 <h3 style="font-size: 1.75rem; margin: 0 0 6px;">CampusBuzz</h3>
