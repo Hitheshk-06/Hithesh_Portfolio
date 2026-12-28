@@ -156,8 +156,8 @@ window.PORTFOLIO_DATA = {
           "Built a platform for students to share notes and study resources with authentication, upload/download, and topic-based tagging, paired with a responsive frontend and real-time collaboration features.",
         stack: ["React", "Node.js", "Python", "Gemini API", "LLM Prompt Engineering"],
         thumbnail: "",
-        repoUrl: "https://github.com/Hitheshk-06",
-        liveUrl: "#",
+        repoUrl: "https://github.com/Hitheshk-06/StudyHive",
+        liveUrl: "https://studyhive-one-sand.vercel.app",
         caseStudyTitle: "StudyHive — Collaborative Study & Resource Sharing Platform",
         caseStudyDetails:
           "Built a platform for students to share notes and study resources with authentication, upload/download, and topic-based tagging. Designed a responsive frontend with real-time collaboration features using React, Node.js, Python, Gemini API, and LLM Prompt Engineering.",
